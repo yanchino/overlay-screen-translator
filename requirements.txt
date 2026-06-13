@@ -1,0 +1,6 @@
+mss
+easyocr
+deep_translator
+keyboard
+numpy
+Pillow
